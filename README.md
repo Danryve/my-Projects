@@ -1,2 +1,3 @@
 # my-Projects
-this account is all about me
+this account is all about Projects
+you can copy this repository into your account.
